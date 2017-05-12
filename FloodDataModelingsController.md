@@ -22,7 +22,7 @@ $request : Request
 ### output
 create.blade.php
 ### deskripsi
-Digunakan untuk membuat data "Flood Data Modeling".
+Digunakan untuk membuat data "Flood Data Modeling" + Validasi.
 
 #  public function show($id)
 ### parameter input
