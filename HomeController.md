@@ -22,7 +22,17 @@ $request : Request
 ### output
 JSON String
 ### deskripsi
-Digunakan untuk mem-filter data ( Kabupaten, Kelurahan ) berdasarkan 
+Digunakan untuk membuat suatu data filter berdasarkan,
+1. ( Kabupaten, Kelurahan )
+2. Filter
+   - House total
+   - Damaged house total
+   - Flood depth
+   - Return period
+3. Year
+   - From
+   - To
+Yang akan menghasilkan / memfilter data menjadi "Flood Historical Event" dan "Flood Simulation Model"
 
 # public function search_district(Request $request)
 ### parameter input
@@ -30,7 +40,7 @@ $request : Request
 ### output
 JSON String
 ### deskripsi
-Digunakan untuk mencari wilayah berdasarkan Kabupaten dan Kelurahan, Ketika memasukan nama daerah kedalam kolom search maka marker peta akan berpindah berdasarkan nama daerah yang di tuju
+Digunakan untuk mencari wilayah berdasarkan Kabupaten dan Kelurahan, Ketika memasukan nama daerah kedalam kolom search maka marker peta akan berpindah berdasarkan nama daerah yang dituju
 
 # public function flood_information(Request $request)
 ### parameter input
@@ -46,7 +56,7 @@ $request : Request
 ### output
 JSON String
 ### deskripsi
-
+Digunakan untuk menghitung kalkulasi kerugian, berdasarkan Jenis Bangunan, Perkiraan Nilai Harga Bangunan, Kedalaman Banjir, dan Rasio 5%
 
 # public function probability(Request $request)
 ### parameter input
@@ -54,7 +64,7 @@ $request : Request
 ### output
 JSON String
 ### deskripsi
-
+Digunakan untuk menghitung persentase Peluang Banjir
 
 # public function download_excel(Request $request)
 ### parameter input
